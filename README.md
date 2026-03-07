@@ -1,3 +1,3 @@
 # Learning-Git
-  ◦ A repository to learn and practice Git commands, workflows, and version control basics.
-  ◦ Practice environment for mastering Git version control and repository management.
+  | A repository to learn and practice Git commands, workflows, and version control basics.
+   | Practice environment for mastering Git version control and repository management.
